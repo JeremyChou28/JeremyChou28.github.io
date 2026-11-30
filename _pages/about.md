@@ -41,6 +41,7 @@ What's more, I am collaborating with [Prof. Kun Zhang](https://sese.sjtu.edu.cn/
 - <span class='paper-badge'>CIKM 2026</span> **Quality Heterogeneity Matters: Adaptive Harmonization for Multi-Sensor Time Series Forecasting**<br>
   _<u><b>Jianping Zhou</b></u>, Bin Lu, Haoyang Yue, Yimian Hu, Gu Tang, Ze Zhao, Zijun Di, Xinbing Wang_<br>
   _ACM International Conference on Information and Knowledge Management_, 2026 (CCF-B)<br>
+  <span class='paper-asset'><a href="https://dl.acm.org/doi/10.1145/3799682.3840935">Page</a></span> <span class='paper-asset'><a href="https://dl.acm.org/doi/epdf/10.1145/3799682.3840935">PDF</a></span>
 
 - <span class='paper-badge'>KDD 2026</span> **OceanVerse: Evaluable 4D Ocean Element Reconstruction Dataset under Realistic Sparsity**<br>
   _Bin Lu, Jingjing Shen, Ze Zhao, <u><b>Jianping Zhou</b></u>, Haonan Qi, Luyu Han, Xiaoying Gan, Meng Jin, Lei Zhou, Luoyi Fu, Xinbing Wang, Chenghu Zhou_<br>
