@@ -158,8 +158,8 @@ What's more, I am collaborating with [Prof. Kun Zhang](https://sese.sjtu.edu.cn/
 
 # 📑 Academic Services
 
-- Conference Reviewer: ACMMM'26, KDD'26, ICLR'26, ICLR'25, IJCAI'25, KDD'25
-- Journal Reviewer: TKDE'25, TITS'25, TKDD'24
+- Conference Reviewer: ICML'27, AAAI'27, ACMMM'26, KDD'26, ICLR'26, ICLR'25, IJCAI'25, KDD'25
+- Journal Reviewer: TKDD'26, TITS'25, TKDE'25, TITS'25, TKDD'24
 
 # 🎖 Honors and Awards
 
@@ -170,6 +170,7 @@ What's more, I am collaborating with [Prof. Kun Zhang](https://sese.sjtu.edu.cn/
 - _2019.10_ First Prize of the 11th College Student Mathematics Competition
 - _2020.12_ First Prize of the 14th International Contest of innovAtionN [\[news\]](https://www.view.sdu.edu.cn/info/1003/144886.htm) -->
 
+- Academic Scholarship for Doctoral Students, Shanghai Jiao Tong University, _2022, 2023, 2024, 2025, 2026_
 - Honorary Bachelor's Degree, Shandong University, _2022_
 - Outstanding Student of Universities in Shandong Province, Department of Education of Shandong Province, _2022_
 - Outstanding Student Leader of Universities in Shandong Province, Department of Education of Shandong Province, _2021_
